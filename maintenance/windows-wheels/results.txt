@@ -1,0 +1,62 @@
+Windows 10 AMD64
+uv 0.13.13 (f213d1e48 2026-12-04 x86_64-pc-windows-msvc)
+--- Python 3.11 / seed
+CPython 3.11.18 Zeep 4.3.3 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS 4.3.3 wrote both SQLite rows
+--- Python 3.11 / base
+CPython 3.11.18 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS fractional cache hit, sync SOAP request and typed reply
+XFAIL #1507 whole-second UTC cache read: invalid literal for int() with base 10: b'00+00'
+PASS missing async extra produced the documented installation hint
+XFAIL #1515 extra cleanup error: 'AsyncTransport' object has no attribute '_close_session'
+--- Python 3.11 / async
+CPython 3.11.18 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS async SOAP request and typed reply, HTTPX 0.29.0
+--- Python 3.12 / seed
+CPython 3.12.14 Zeep 4.3.3 lxml 6.2.1 requests 2.34.2 SQLite 3.53.1
+PASS 4.3.3 wrote both SQLite rows
+--- Python 3.12 / base
+CPython 3.12.14 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.53.1
+PASS fractional cache hit, sync SOAP request and typed reply
+XFAIL #1507 whole-second UTC cache read: invalid literal for int() with base 10: b'00+00'
+PASS missing async extra produced the documented installation hint
+XFAIL #1515 extra cleanup error: 'AsyncTransport' object has no attribute '_close_session'
+--- Python 3.12 / async
+CPython 3.12.14 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.53.1
+PASS async SOAP request and typed reply, HTTPX 0.29.0
+--- Python 3.13 / seed
+CPython 3.13.18 Zeep 4.3.3 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS 4.3.3 wrote both SQLite rows
+--- Python 3.13 / base
+CPython 3.13.18 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS fractional cache hit, sync SOAP request and typed reply
+XFAIL #1507 whole-second UTC cache read: invalid literal for int() with base 10: b'00+00'
+PASS missing async extra produced the documented installation hint
+XFAIL #1515 extra cleanup error: 'AsyncTransport' object has no attribute '_close_session'
+--- Python 3.13 / async
+CPython 3.13.18 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS async SOAP request and typed reply, HTTPX 0.29.0
+--- Python 3.14 / seed
+CPython 3.14.10 Zeep 4.3.3 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS 4.3.3 wrote both SQLite rows
+--- Python 3.14 / base
+CPython 3.14.10 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS fractional cache hit, sync SOAP request and typed reply
+XFAIL #1507 whole-second UTC cache read: invalid literal for int() with base 10: b'00+00'
+PASS missing async extra produced the documented installation hint
+XFAIL #1515 extra cleanup error: 'AsyncTransport' object has no attribute '_close_session'
+--- Python 3.14 / async
+CPython 3.14.10 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS async SOAP request and typed reply, HTTPX 0.29.0
+--- Python 3.15 / seed
+CPython 3.15.2 Zeep 4.3.3 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS 4.3.3 wrote both SQLite rows
+--- Python 3.15 / base
+CPython 3.15.2 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS fractional cache hit, sync SOAP request and typed reply
+XFAIL #1507 whole-second UTC cache read: invalid literal for int() with base 10: b'00+00'
+PASS missing async extra produced the documented installation hint
+XFAIL #1515 extra cleanup error: 'AsyncTransport' object has no attribute '_close_session'
+--- Python 3.15 / async
+CPython 3.15.2 Zeep 5.0.0 lxml 6.2.1 requests 2.34.2 SQLite 3.54.1
+PASS async SOAP request and typed reply, HTTPX 0.29.0
